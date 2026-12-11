@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Source/design files (gak perlu di-deploy)
+_source-hd/
+logo company.pdf
+
+# IDE
+.vscode/
+.idea/
