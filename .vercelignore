@@ -1,0 +1,8 @@
+.netlify-token
+.netlify/
+.git/
+_source-hd/
+logo company.pdf
+chimz-website.zip
+*.mp4
+node_modules/

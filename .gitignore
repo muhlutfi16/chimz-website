@@ -10,3 +10,12 @@ logo company.pdf
 # IDE
 .vscode/
 .idea/
+
+# Secrets — jangan pernah commit token ini
+.netlify-token
+.netlify/
+
+# Build artifact sementara
+chimz-website.zip
+
+.vercel
